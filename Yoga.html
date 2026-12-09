@@ -110,6 +110,13 @@
          box-shadow: 0 10px 40px rgba(0, 0, 0, .08);
       }
 
+      .gradient {
+         background: linear-gradient(135deg, var(--accent), var(--accent-light));
+         -webkit-background-clip: text;
+         background-clip: text;
+         -webkit-text-fill-color: transparent;
+      }
+      
       .brand {
          display: flex;
          align-items: center;
@@ -134,12 +141,19 @@
          padding: 80px 0 30px;
       }
 
+      .title {
+         margin-bottom: 24px;
+         margin-left: 15px;
+         font-size: clamp(22px, 4vw, 38px);
+         line-height: .92;
+         letter-spacing: -.04em;
+      }
       /* Music */
 
       .video-card {
          margin-top: 30px;
          padding: 10px;
-
+         padding-top: 30px;
          border: 1px solid var(--border);
 
          border-radius: 24px;
@@ -318,7 +332,12 @@
          </div>
 
          <div class="video-card">
-
+            <div class="title">
+               <a href="https://youtube.com/playlist?list=PLaDDhp-q5LqE&si=P2BvB5Cx9lMa1KdC"
+                  target="_blank" rel="noopener noreferrer">
+                  Youtube <span class="gradient">Yoga</span> Playlist ↗
+               </a>
+            </div>
             <div class="music-player">
                <iframe width=100% height="315" style="border-radius: 13px;;"
                   src="https://www.youtube-nocookie.com/embed/videoseries?si=W61w8IbDokjGMEAj&amp;list=PLaDDhp-q5LqE"
