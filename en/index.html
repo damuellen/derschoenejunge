@@ -172,7 +172,7 @@
          justify-content: space-between;
          padding: 5px 12px 5px 24px;
          border: 1px solid var(--border);
-         border-radius: 23px;
+         border-radius: 999px;
          background: var(--surface);
          backdrop-filter: blur(25px);
          -webkit-backdrop-filter: blur(25px);
@@ -692,7 +692,7 @@
             border-radius: 13px;
          }
 
-         .tiktok-card {
+         .tiktok-card iframe {
             padding: 0px;
             border: 0px;
             border-radius: 13px;
@@ -1106,17 +1106,13 @@
             On <span class="gradient">TikTok</span>, too
          </h2>
          <div class="tiktok-card">
-            <div class="tiktok-lazy">
-               <blockquote class="tiktok-embed"
-                  cite="https://www.tiktok.com/@derschoenejunge"
-                  data-unique-id="derschoenejunge" data-embed-from="embed_page"
-                  d data-embed-type="creator"
-                  style="max-width:870px; min-width:288px; margin: auto">
-                  <section> <a target="_blank"
-                        href="https://www.tiktok.com/@derschoenejunge?refer=creator_embed">@derschoenejunge</a>
-                  </section>
-               </blockquote>
-            </div>
+            <blockquote class="tiktok-embed" cite="https://www.tiktok.com/@derschoenejunge"
+               data-unique-id="derschoenejunge" data-embed-from="embed_page" d data-embed-type="creator"
+               style="max-width:900px; min-width:288px; margin: auto;">
+               <section> <a target="_blank"
+                     href="https://www.tiktok.com/@derschoenejunge?refer=creator_embed">@derschoenejunge</a>
+               </section>
+            </blockquote>
          </div>
 
          <script>
@@ -1172,7 +1168,7 @@
                });
 
                document
-                  .querySelectorAll('.tiktok-lazy .tiktok-embed')
+                  .querySelectorAll('.tiktok-card .tiktok-embed')
                   .forEach(embed => observer.observe(embed));
             })();
          </script>
