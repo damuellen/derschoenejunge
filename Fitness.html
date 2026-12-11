@@ -192,11 +192,11 @@
       }
 
       .hero-text {
-         max-width: 900px;
+         max-width: 880px;
          color: var(--muted);
          font-size: clamp(17px, 2vw, 20px);
          line-height: 1.6;
-         margin-top: 10px;
+         margin-left: 10px;
       }
 
       .button {
@@ -221,7 +221,7 @@
       .section {
          width: min(900px, 92%);
          margin: auto;
-         padding: 110px 0 10px;
+         padding: 10px 0 10px;
       }
 
       .section-title {
@@ -251,22 +251,6 @@
 
       .photo-card p+p {
          margin-top: 24px;
-      }
-
-      .featured {
-         overflow: hidden;
-
-         padding: 12px;
-
-         border: 1px solid var(--border);
-         border-radius: var(--radius-xl);
-
-         background: var(--surface);
-
-         backdrop-filter: blur(30px);
-         -webkit-backdrop-filter: blur(30px);
-
-         box-shadow: var(--shadow);
       }
 
       .video {
@@ -304,7 +288,6 @@
 
          font-size: 14px;
       }
-
 
       /* Video Grid */
 
@@ -379,22 +362,6 @@
          -webkit-backdrop-filter: blur(30px);
          box-shadow: var(--shadow);
          overflow: hidden;
-      }
-
-      .photo {
-         position: relative;
-         overflow: hidden;
-         border-radius: 24px;
-         background: #000;
-      }
-
-      .photo img {
-         display: block;
-         width: 100%;
-         height: auto;
-         max-height: 760px;
-         object-fit: cover;
-         transition: transform .8s cubic-bezier(.2, .7, .2, 1);
       }
 
       .photo:hover img {
@@ -494,7 +461,6 @@
             flex-direction: column;
             gap: 6px;
          }
-
 
          footer {
             flex-direction: column;
@@ -608,7 +574,7 @@
 
    <main>
 
-      <section class="section" id="films">
+      <section class="section" id="films" style="margin-top: 100px;">
 
          <div class="section-header">
 
@@ -670,9 +636,10 @@
                Tanja,
                <span class="gradient">Thorsten</span>,
                und Yve
-            haben mir <span class="gradient">geholfen</span>, in <span class="gradient">Bestform</span> zu kommen.</p>
+            haben mir <span class="gradient">geholfen</span>,<br>in <span class="gradient">Bestform</span> zu kommen.</p>
             <p>Ohne eure Unterstützung wäre ich heute nicht, wo ich bin. 💪<br>Dafür möchte ich euch von ❤️ danken.<br></p>
          </div>
+         <div></div>
       </section>
 
       <svg hidden style="display: none" class="icon-TikTok" aria-hidden="true"
