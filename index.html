@@ -354,7 +354,7 @@
       .video-container {
          width: 100%;
          max-width: 900px;
-         background: #000;
+         background: var(--bg);
 
          border-radius: 13px;
       }
@@ -385,7 +385,7 @@
          overflow: hidden;
          position: relative;
 
-         background: #000;
+         background: var(--bg);
 
          border-radius: 13px;
       }
@@ -402,6 +402,7 @@
 
       .video-caption {
          padding: 22px 10px 12px;
+         background: var(--surface);
       }
 
       .video-caption h3 {
@@ -459,22 +460,6 @@
 
       .video-card .video iframe {
          aspect-ratio: 16 / 9;
-      }
-
-      .video-info {
-         padding: 16px 7px 9px;
-      }
-
-      .video-info h3 {
-         font-size: 17px;
-      }
-
-      .video-info p {
-         margin-top: 5px;
-
-         color: var(--muted);
-
-         font-size: 13px;
       }
 
       .photo-card {
@@ -1154,7 +1139,7 @@
 
                </div>
 
-               <div class="video-info">
+               <div class="video-caption">
 
                   <h3>
                      Critical Kush Blüte Woche 10
@@ -1181,7 +1166,7 @@
 
                   </div>
 
-                  <div class="video-info">
+                  <div class="video-caption">
 
                      <h3>
                         Critical Kush Blüte Woche 12
