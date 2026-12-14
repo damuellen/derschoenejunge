@@ -413,6 +413,10 @@
          gap: 18px;
       }
 
+      .tiktok-card {
+         margin-top: 30px;
+      }
+
       .video-card {
          margin-top: 30px;
          padding: 10px;
@@ -458,13 +462,23 @@
       }
 
       .tiktok-card iframe {
-         margin-top: 30px;
          border-radius: 24px;
          background: var(--surface);
          backdrop-filter: blur(30px);
          -webkit-backdrop-filter: blur(30px);
          box-shadow: var(--shadow);
          overflow: hidden;
+         height: 500px !important;
+         min-height: 500px !important;
+         max-height: 500px !important;
+      }
+
+      .tiktok-card .tiktok-embed {
+         background: var(--surface);
+         border-radius: 24px;
+         height: 500px !important;
+         min-height: 500px !important;
+         max-height: 500px !important;
       }
 
       .photo-card {
