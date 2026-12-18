@@ -70,6 +70,9 @@
          --accent: #fa2d48;
          --accent-light: #ff7185;
          --shadow: 0 30px 90px rgba(0, 0, 0, .12);
+
+         --radius-xl: 24px;
+         --radius-lg: 13px;
       }
 
       svg {
@@ -86,6 +89,8 @@
             --accent: #ff375f;
             --accent-light: #ff7185;
             --shadow: 0 30px 100px rgba(0, 0, 0, .45);
+            --radius-xl: 24px;
+            --radius-lg: 13px;
          }
 
          svg {
@@ -172,6 +177,7 @@
          justify-content: space-between;
          padding: 5px 12px 5px 24px;
          border: 1px solid var(--border);
+         corner-shape: squircle;
          border-radius: 999px;
          background: var(--surface);
          backdrop-filter: blur(25px);
@@ -199,6 +205,7 @@
          font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display",
             "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
          padding: 9px 17px;
+         corner-shape: squircle;
          border-radius: 999px;
          font-size: 12px;
          font-weight: 700;
@@ -283,6 +290,7 @@
          align-items: center;
          justify-content: center;
          padding: 0 23px;
+         corner-shape: squircle;
          border-radius: 999px;
          font-size: 14px;
          font-weight: 700;
@@ -313,7 +321,8 @@
          margin-top: 30px;
          padding: 32px;
          border: 1px solid var(--border);
-         border-radius: 24px;
+         corner-shape: squircle;
+         border-radius: var(--radius-xl);
          background: var(--surface);
          backdrop-filter: blur(30px);
          -webkit-backdrop-filter: blur(30px);
@@ -338,7 +347,8 @@
          max-width: 900px;
          background: var(--bg);
 
-         border-radius: 13px;
+         corner-shape: squircle;
+         border-radius: var(--radius-lg);
       }
 
       .video-container video {
@@ -353,6 +363,7 @@
          padding: 12px;
 
          border: 1px solid var(--border);
+         corner-shape: squircle;
          border-radius: var(--radius-xl);
 
          background: var(--surface);
@@ -369,7 +380,8 @@
 
          background: var(--bg);
 
-         border-radius: 13px;
+         corner-shape: squircle;
+         border-radius: var(--radius-lg);
       }
 
       .video iframe {
@@ -417,7 +429,8 @@
 
          border: 1px solid var(--border);
 
-         border-radius: 24px;
+         corner-shape: squircle;
+         border-radius: var(--radius-xl);
          background: var(--surface);
 
          backdrop-filter: blur(20px);
@@ -439,7 +452,8 @@
       }
 
       .video-card .video {
-         border-radius: 13px;
+         corner-shape: squircle;
+         border-radius: var(--radius-lg);
       }
 
       .video-card .video iframe {
@@ -448,7 +462,8 @@
 
       .tiktok-card {
          margin-top: 30px;
-         border-radius: 24px;
+         corner-shape: squircle;
+         border-radius: var(--radius-xl);
          background: var(--surface);
          backdrop-filter: blur(30px);
          -webkit-backdrop-filter: blur(30px);
@@ -460,7 +475,8 @@
          margin-top: 30px;
          padding: 10px;
          border: 1px solid var(--border);
-         border-radius: 24px;
+         corner-shape: squircle;
+         border-radius: var(--radius-xl);
          background: var(--surface);
          backdrop-filter: blur(30px);
          -webkit-backdrop-filter: blur(30px);
@@ -471,7 +487,8 @@
       .photo {
          position: relative;
          overflow: hidden;
-         border-radius: 13px;
+         corner-shape: squircle;
+         border-radius: var(--radius-lg);
          background: #000;
       }
 
@@ -508,7 +525,8 @@
       .music-card {
          margin-top: 30px;
          padding: 10px;
-         border-radius: 24px;
+         corner-shape: squircle;
+         border-radius: var(--radius-xl);
          border: 1px solid var(--border);
 
          background: var(--surface);
@@ -522,7 +540,8 @@
       .music-player {
          overflow: hidden;
 
-         border-radius: 13px;
+         corner-shape: squircle;
+         border-radius: var(--radius-lg);
 
          background: #000;
       }
@@ -597,7 +616,8 @@
 
       .video,
       .music-player {
-         border-radius: 13px;
+         corner-shape: squircle;
+         border-radius: var(--radius-lg);
       }
 
       footer {

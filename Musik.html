@@ -119,6 +119,7 @@
 
       .orb {
          position: absolute;
+         corner-shape: squircle;
          border-radius: 50%;
          filter: blur(110px);
       }
@@ -162,6 +163,7 @@
          align-items: center;
          padding: 5px 12px 5px 24px;
          border: 1px solid var(--border);
+         corner-shape: squircle;
          border-radius: 999px;
          background: var(--surface);
          backdrop-filter: blur(25px);
@@ -189,6 +191,7 @@
          font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display",
             "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
          padding: 9px 17px;
+         corner-shape: squircle;
          border-radius: 999px;
          font-size: 12px;
          font-weight: 700;
@@ -281,6 +284,7 @@
          align-items: center;
          justify-content: center;
          padding: 0 23px;
+         corner-shape: squircle;
          border-radius: 999px;
          font-size: 14px;
          font-weight: 700;
@@ -322,7 +326,8 @@
          padding-top: 30px;
          border: 1px solid var(--border);
 
-         border-radius: 24px;
+         corner-shape: squircle;
+         border-radius: var(--radius-xl);
          background: var(--surface);
 
          backdrop-filter: blur(30px);
@@ -334,7 +339,8 @@
       .music-card {
          margin-top: 30px;
          padding: 10px;
-         border-radius: 24px;
+         corner-shape: squircle;
+         border-radius: var(--radius-xl);
          border: 1px solid var(--border);
 
          background: var(--surface);
@@ -348,7 +354,8 @@
       .music-player {
          overflow: hidden;
 
-         border-radius: 13px;
+         corner-shape: squircle;
+         border-radius: var(--radius-lg);
 
          background: #000;
       }
@@ -365,7 +372,8 @@
 
       .video,
       .music-player {
-         border-radius: 13px;
+         corner-shape: squircle;
+         border-radius: var(--radius-lg);
       }
 
       footer {
@@ -537,7 +545,7 @@
 
             <div class="music-player">
 
-               <iframe data-testid="embed-iframe" style="border-radius: 13px;"
+               <iframe data-testid="embed-iframe" style="border-radius: var(--radius-lg);"
                   src="https://open.spotify.com/embed/playlist/4YYqVHaeCVXSMyptZOPhtt?utm_source=generator&theme=0&si=033fcc248e914979"
                   width="100%" height="452" frameBorder="0" allowfullscreen=""
                   allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
@@ -553,7 +561,7 @@
                <iframe
                   allow="autoplay *; encrypted-media *; fullscreen *; clipboard-write"
                   frameborder="0" height="452"
-                  style="width:100%;max-width:1000px;overflow:hidden;border-radius: 13px;"
+                  style="width:100%;max-width:1000px;overflow:hidden;border-radius: var(--radius-lg);"
                   sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation"
                   src="https://embed.music.apple.com/de/playlist/lieblingstitel/pl.u-r0UlKrEm?theme=dark">
                </iframe>
@@ -569,7 +577,7 @@
                </a>
             </div>
             <div class="music-player">
-               <iframe width=100% height="500" style="border-radius: 13px;"
+               <iframe width=100% height="500" style="border-radius: var(--radius-lg);"
                   src="https://www.youtube-nocookie.com/embed/videoseries?si=LBy7w7Mbo1jZ8-NC&amp;list=PLVETr1JlTUUc"
                   title="YouTube video player" frameborder="0"
                   allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
@@ -587,7 +595,7 @@
                </a>
             </div>
             <div class="music-player">
-               <iframe width=100% height="500" style="border-radius: 13px;"
+               <iframe width=100% height="500" style="border-radius: var(--radius-lg);"
                   src="https://www.youtube-nocookie.com/embed/videoseries?si=avLskUjIbHFjjSTl&amp;list=PLBxu9AZ0Uy4s"
                   title="YouTube video player" frameborder="0"
                   allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
@@ -605,7 +613,7 @@
                </a>
             </div>
             <div class="music-player">
-               <iframe width=100% height="500" style="border-radius: 13px;"
+               <iframe width=100% height="500" style="border-radius: var(--radius-lg);"
                   src="https://www.youtube-nocookie.com/embed/videoseries?si=Ox-pgQVBqg8jm-H1&amp;list=PLGpVYVxJHJmA"
                   title="YouTube video player" frameborder="0"
                   allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"

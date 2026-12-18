@@ -108,6 +108,7 @@
          content: "";
          width: 7px;
          height: 7px;
+         corner-shape: squircle;
          border-radius: 50%;
          background: var(--accent);
          box-shadow: 0 0 14px rgba(250, 45, 72, 0.5);
@@ -135,7 +136,8 @@
          background: var(--card);
          border: 1px solid var(--border);
 
-         border-radius: 28px;
+         corner-shape: squircle;
+         border-radius: var(--radius-xl);
          padding: 18px;
 
          box-shadow: var(--shadow);
@@ -153,7 +155,8 @@
          background: var(--card);
          border: 1px solid var(--border);
 
-         border-radius: 28px;
+         corner-shape: squircle;
+         border-radius: var(--radius-xl);
          padding: 18px;
 
          box-shadow: var(--shadow);
@@ -168,7 +171,8 @@
 
       .player-wrapper {
          overflow: hidden;
-         border-radius: 13px;
+         corner-shape: squircle;
+         border-radius: var(--radius-lg);
          background: #000;
       }
 
@@ -211,16 +215,19 @@
 
          embed {
             padding: 10px;
-            border-radius: 999px;
+            corner-shape: squircle;
+            border-radius: var(--radius-xl);
          }
 
          .music-card {
             padding: 10px;
-            border-radius: 999px;
+            corner-shape: squircle;
+            border-radius: var(--radius-xl);
          }
 
          .player-wrapper {
-            border-radius: 15px;
+            corner-shape: squircle;
+            border-radius: var(--radius-lg);
          }
 
          .player-wrapper iframe {

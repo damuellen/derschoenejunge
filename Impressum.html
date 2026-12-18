@@ -29,8 +29,8 @@
          --shadow:
             0 30px 90px rgba(0, 0, 0, 0.12);
 
-         --radius-xl: 32px;
-         --radius-lg: 24px;
+         --radius-xl: 24px;
+         --radius-lg: 13px;
       }
 
       @media (prefers-color-scheme: dark) {
@@ -46,6 +46,8 @@
 
             --shadow:
                0 30px 100px rgba(0, 0, 0, 0.45);
+            --radius-xl: 24px;
+            --radius-lg: 13px;
          }
       }
 
@@ -158,6 +160,7 @@
          align-items: center;
          padding: 5px 12px 5px 24px;
          border: 1px solid var(--border);
+         corner-shape: squircle;
          border-radius: 999px;
          background: var(--surface);
          backdrop-filter: blur(25px);
@@ -178,6 +181,7 @@
          font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display",
             "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
          padding: 9px 17px;
+         corner-shape: squircle;
          border-radius: 999px;
          font-size: 12px;
          font-weight: 700;
@@ -251,6 +255,7 @@
       .nav-button {
          padding: 9px 17px;
 
+         corner-shape: squircle;
          border-radius: 999px;
 
          color: #fff;
@@ -312,6 +317,7 @@
          border:
             1px solid var(--border);
 
+         corner-shape: squircle;
          border-radius:
             var(--radius-xl);
 
